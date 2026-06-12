@@ -3,186 +3,225 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yash Gowda Cricket Prediction</title>
+<title>YASH GOWDA CRICKET PREDICTION</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '36343468281935525');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=36343468281935525&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
 
 <style>
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
 
 body{
-    background:#02122b;
-    color:#fff;
-    text-align:center;
+background:#02122b;
+color:white;
+text-align:center;
 }
 
 .container{
-    max-width:1000px;
-    margin:auto;
-    padding:20px;
+max-width:1000px;
+margin:auto;
+padding:20px;
 }
 
 .logo{
-    font-size:55px;
-    font-weight:bold;
-    margin-top:20px;
+font-size:55px;
+font-weight:bold;
+margin-top:20px;
 }
 
 .subtitle{
-    color:#3ea6ff;
-    font-size:22px;
-    margin-bottom:40px;
+font-size:22px;
+color:#3ea6ff;
+margin-bottom:30px;
 }
 
 .main-title{
-    font-size:60px;
-    font-weight:bold;
+font-size:60px;
+font-weight:bold;
 }
 
 .prediction{
-    font-size:90px;
-    color:#ffd700;
-    font-weight:bold;
-    line-height:1;
+font-size:90px;
+font-weight:bold;
+color:#ffd700;
+line-height:1;
 }
 
 .accuracy{
-    font-size:55px;
-    font-weight:bold;
-    margin-bottom:20px;
+font-size:55px;
+font-weight:bold;
+margin-top:10px;
 }
 
 .text{
-    font-size:22px;
-    margin-bottom:40px;
+font-size:22px;
+margin:25px 0;
+line-height:1.5;
 }
 
 .features{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:15px;
-    margin-bottom:40px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+margin-top:30px;
 }
 
 .box{
-    background:#082c61;
-    border:1px solid #2d6cff;
-    border-radius:15px;
-    padding:20px;
+background:#082c61;
+padding:20px;
+border-radius:15px;
+border:1px solid #2d6cff;
 }
 
 .box h2{
-    color:#ffd700;
-    font-size:32px;
+color:#ffd700;
+font-size:30px;
+margin-bottom:10px;
 }
 
 .telegram-box{
-    background:#082c61;
-    border-radius:20px;
-    padding:20px;
-    margin-bottom:20px;
+background:#082c61;
+padding:20px;
+border-radius:20px;
+margin-top:35px;
 }
 
 .telegram-box h2{
-    font-size:40px;
+font-size:38px;
 }
 
 .telegram-box p{
-    color:#3ea6ff;
+color:#3ea6ff;
+margin-top:5px;
 }
 
 .join-btn{
-    display:inline-block;
-    text-decoration:none;
-    color:white;
-    background:#0066ff;
-    padding:14px 40px;
-    border-radius:50px;
-    font-size:24px;
-    font-weight:bold;
-    box-shadow:0 0 20px #0066ff;
-    transform:scale(0.85); /* Zoom Out */
-    transition:.3s;
+display:inline-block;
+margin-top:20px;
+padding:12px 35px;
+background:#0066ff;
+color:white;
+text-decoration:none;
+font-size:22px;
+font-weight:bold;
+border-radius:50px;
+box-shadow:0 0 15px #0066ff;
+transform:scale(0.85);
+transition:.3s;
 }
 
 .join-btn:hover{
-    transform:scale(0.90);
+transform:scale(0.90);
 }
 
 @media(max-width:768px){
 
 .features{
-    grid-template-columns:repeat(2,1fr);
+grid-template-columns:repeat(2,1fr);
 }
 
 .logo{
-    font-size:40px;
+font-size:40px;
 }
 
 .main-title{
-    font-size:40px;
+font-size:40px;
 }
 
 .prediction{
-    font-size:60px;
+font-size:55px;
 }
 
 .accuracy{
-    font-size:35px;
+font-size:35px;
+}
+
+.text{
+font-size:18px;
+}
+
+.join-btn{
+font-size:18px;
 }
 }
 </style>
-
 </head>
+
 <body>
 
 <div class="container">
 
-    <div class="logo">YASH GOWDA</div>
-    <div class="subtitle">CRICKET PREDICTION</div>
+<div class="logo">YASH GOWDA</div>
+<div class="subtitle">CRICKET PREDICTION</div>
 
-    <div class="main-title">BEST CRICKET</div>
-    <div class="prediction">PREDICTIONS</div>
-    <div class="accuracy">HIGH ACCURACY</div>
+<div class="main-title">BEST CRICKET</div>
+<div class="prediction">PREDICTIONS</div>
+<div class="accuracy">HIGH ACCURACY</div>
 
-    <div class="text">
-        Accurate Predictions, Better Winning!<br>
-        ఖచ్చితమైన ప్రిడిక్షన్స్, మెరుగైన విజయాలు!
-    </div>
+<div class="text">
+Accurate Predictions, Better Winning!<br>
+ఖచ్చితమైన ప్రిడిక్షన్స్, మెరుగైన విజయాలు!
+</div>
 
-    <div class="features">
-        <div class="box">
-            <h2>90%+</h2>
-            Accuracy
-        </div>
+<div class="features">
 
-        <div class="box">
-            <h2>DAILY</h2>
-            Winning Tips
-        </div>
+<div class="box">
+<h2>90%+</h2>
+Accuracy
+</div>
 
-        <div class="box">
-            <h2>EXPERT</h2>
-            Analysis
-        </div>
+<div class="box">
+<h2>DAILY</h2>
+Winning Tips
+</div>
 
-        <div class="box">
-            <h2>TRUSTED</h2>
-            10K+ Users
-        </div>
-    </div>
+<div class="box">
+<h2>EXPERT</h2>
+Analysis
+</div>
 
-    <div class="telegram-box">
-        <h2>YASH GOWDA</h2>
-        <p>CRICKET PREDICTION CHANNEL</p>
-    </div>
+<div class="box">
+<h2>TRUSTED</h2>
+10K+ Users
+</div>
 
-    <a href="https://t.me/+apNaY4P2Kog0N2Y1" target="_blank" class="join-btn">
-        JOIN TELEGRAM
-    </a>
+</div>
+
+<div class="telegram-box">
+<h2>YASH GOWDA</h2>
+<p>CRICKET PREDICTION CHANNEL</p>
+</div>
+
+<a href="https://t.me/+apNaY4P2Kog0N2Y1" target="_blank" class="join-btn">
+JOIN TELEGRAM
+</a>
 
 </div>
 
