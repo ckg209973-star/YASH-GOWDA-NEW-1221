@@ -1,214 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yash Gowda Cricket Prediction</title>
 
-    <!-- Meta Pixel Code -->
-    <script>
-        ! function(f, b, e, v, n, t, s) {
-            if (f.fbq) return;
-            n = f.fbq = function() {
-                n.callMethod ?
-                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
-            };
-            if (!f._fbq) f._fbq = n;
-            n.push = n;
-            n.loaded = !0;
-            n.version = '2.0';
-            n.queue = [];
-            t = b.createElement(e);
-            t.async = !0;
-            t.src = v;
-            s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }
-        (window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '1183539050152137');
-        fbq('track', 'PageView');
-    </script>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
 
-    <noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1183539050152137&ev=PageView&noscript=1"/>
-</noscript>
-    <!-- End Meta Pixel Code -->
+body{
+    background:#02122b;
+    color:#fff;
+    text-align:center;
+}
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Garud Fixer (Baazigar)</title>
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
 
-    <!-- Preload background for faster render -->
-    <link rel="preload" as="image" href="https://applescoop.org/image/wallpapers/iphone/iphone-dark-black-and-blue-abstract-impede-depth-effect-with-think-lines-apple-iphone-21-09-2025-1758398684-hd-wallpaper.webp">
+.logo{
+    font-size:55px;
+    font-weight:bold;
+    margin-top:20px;
+}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-        }
+.subtitle{
+    color:#3ea6ff;
+    font-size:22px;
+    margin-bottom:40px;
+}
 
-        body {
-            background: #0c0f1a url("https://applescoop.org/image/wallpapers/iphone/iphone-dark-black-and-blue-abstract-impede-depth-effect-with-think-lines-apple-iphone-21-09-2025-1758398684-hd-wallpaper.webp") center/cover no-repeat fixed;
-            color: #fff;
-            min-height: 100vh;
-        }
+.main-title{
+    font-size:60px;
+    font-weight:bold;
+}
 
-        .overlay {
-            background: rgba(10, 12, 22, .82);
-            min-height: 100vh;
-        }
+.prediction{
+    font-size:90px;
+    color:#ffd700;
+    font-weight:bold;
+    line-height:1;
+}
 
-        .container {
-            max-width: 420px;
-            margin: auto;
-            padding: 20px 15px 90px;
-        }
+.accuracy{
+    font-size:55px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
 
-        /* Profile */
+.text{
+    font-size:22px;
+    margin-bottom:40px;
+}
 
-        .profile-box {
-            text-align: center;
-            margin-bottom: 20px;
-        }
+.features{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-bottom:40px;
+}
 
-        .profile-box img {
-            width: 95px;
-            height: 95px;
-            border-radius: 50%;
-            border: 2px solid #ffffff55;
-        }
+.box{
+    background:#082c61;
+    border:1px solid #2d6cff;
+    border-radius:15px;
+    padding:20px;
+}
 
-        .profile-box h1 {
-            margin-top: 10px;
-            font-size: 1.5rem;
-            font-weight: 700;
-        }
+.box h2{
+    color:#ffd700;
+    font-size:32px;
+}
 
-        /* Card */
+.telegram-box{
+    background:#082c61;
+    border-radius:20px;
+    padding:20px;
+    margin-bottom:20px;
+}
 
-        .card {
-            background: #ffffff12;
-            border: 1px solid #ffffff20;
-            border-radius: 12px;
-            padding: 16px;
-            margin-bottom: 15px;
-            text-align: center;
-        }
+.telegram-box h2{
+    font-size:40px;
+}
 
-        /* Button */
+.telegram-box p{
+    color:#3ea6ff;
+}
 
-        .btn {
-            display: block;
-            margin-top: 14px;
-            padding: 14px;
-            border-radius: 30px;
-            background: #1fa2ff;
-            color: #fff;
-            font-weight: 700;
-            text-decoration: none;
-        }
+.join-btn{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    background:#0066ff;
+    padding:14px 40px;
+    border-radius:50px;
+    font-size:24px;
+    font-weight:bold;
+    box-shadow:0 0 20px #0066ff;
+    transform:scale(0.85); /* Zoom Out */
+    transition:.3s;
+}
 
-        /* Features */
+.join-btn:hover{
+    transform:scale(0.90);
+}
 
-        .features {
-            list-style: none;
-            margin-top: 8px;
-        }
+@media(max-width:768px){
 
-        .features li {
-            font-size: .95rem;
-            margin: 6px 0;
-        }
+.features{
+    grid-template-columns:repeat(2,1fr);
+}
 
-        .features li::before {
-            content: "✓ ";
-            color: #4caf50;
-        }
+.logo{
+    font-size:40px;
+}
 
-        /* Footer */
+.main-title{
+    font-size:40px;
+}
 
-        .footer {
-            text-align: center;
-            font-size: .85rem;
-            opacity: .85;
-        }
+.prediction{
+    font-size:60px;
+}
 
-        .footer a {
-            color: #6bd4ff;
-            text-decoration: none;
-        }
+.accuracy{
+    font-size:35px;
+}
+}
+</style>
 
-        /* Bottom CTA */
-
-        .bottom-bar {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: #000000cc;
-            padding: 10px;
-            text-align: center;
-        }
-
-        .bottom-bar a {
-            display: inline-block;
-            width: 90%;
-            max-width: 320px;
-            padding: 14px;
-            border-radius: 30px;
-            background: #12d8fa;
-            color: #000;
-            font-weight: 700;
-            text-decoration: none;
-        }
-    </style>
 </head>
-
 <body>
-    <div class="overlay">
 
-        <div class="container">
+<div class="container">
 
-            <div class="profile-box">
-                <img src="https://d1yei2z3i6k35z.cloudfront.net/13184094/6952a267b21b7_40bb2f3d-25fd-484d-9b63-a8468a701820.jfif" alt="Garud Fixer">
-                <h1>Garud Fixer (Baazigar)</h1>
-            </div>
+    <div class="logo">YASH GOWDA</div>
+    <div class="subtitle">CRICKET PREDICTION</div>
 
-            <div class="card">
-                <h2>Cricket Match Predictions</h2>
-                <p style="opacity:.9;">Well researched match insights & analysis</p>
-                <a href="https://t.me/+9WnufKITJK9lM2I1" class="btn">Join Free Telegram Channel</a>
-            </div>
+    <div class="main-title">BEST CRICKET</div>
+    <div class="prediction">PREDICTIONS</div>
+    <div class="accuracy">HIGH ACCURACY</div>
 
-            <div class="card">
-                <h2>What You Get</h2>
-                <ul class="features">
-                    <li>Match & Toss Analysis</li>
-                    <li>Team Performance Insights</li>
-                    <li>Daily Free Updates</li>
-                    <li>Simple & Clean Info</li>
-                </ul>
-            </div>
-
-            <div class="card">
-                <p style="opacity:.9;">
-                    Trusted by thousands of cricket lovers across India.
-                </p>
-            </div>
-
-            <div class="footer">
-                Marketing by :
-                <a href="https://t.me/+lpl9wSvnR3YyZjA1">QB Agency™</a>
-            </div>
-
-        </div>
-
-        <div class="bottom-bar">
-            <a href="https://t.me/+9WnufKITJK9lM2I1">अभी टेलीग्राम जॉइन करें</a>
-        </div>
-
+    <div class="text">
+        Accurate Predictions, Better Winning!<br>
+        ఖచ్చితమైన ప్రిడిక్షన్స్, మెరుగైన విజయాలు!
     </div>
-</body>
 
+    <div class="features">
+        <div class="box">
+            <h2>90%+</h2>
+            Accuracy
+        </div>
+
+        <div class="box">
+            <h2>DAILY</h2>
+            Winning Tips
+        </div>
+
+        <div class="box">
+            <h2>EXPERT</h2>
+            Analysis
+        </div>
+
+        <div class="box">
+            <h2>TRUSTED</h2>
+            10K+ Users
+        </div>
+    </div>
+
+    <div class="telegram-box">
+        <h2>YASH GOWDA</h2>
+        <p>CRICKET PREDICTION CHANNEL</p>
+    </div>
+
+    <a href="https://t.me/+apNaY4P2Kog0N2Y1" target="_blank" class="join-btn">
+        JOIN TELEGRAM
+    </a>
+
+</div>
+
+</body>
 </html>
